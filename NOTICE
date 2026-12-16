@@ -1,0 +1,21 @@
+Third-party data in artifacts.zip
+=================================
+
+The code, text, and model predictions in this repository are released under
+the MIT License (see LICENSE).
+
+Each preds_*.npz file in artifacts.zip also stores an `actual` array holding
+the observed target values of the evaluation windows. Those values are
+excerpts of the source datasets, not original work, and they remain under
+the terms of the dataset they come from:
+
+  NYU-METS        GNU General Public License v3.0
+                  https://github.com/NYU-METS/Main
+  Irish 5G        Terms set by the dataset authors (no license stated)
+                  https://github.com/uccmisl/5Gdataset
+                  https://doi.org/10.5281/zenodo.3751194
+  5G Campus QoS   Creative Commons Attribution 4.0 International
+                  https://doi.org/10.5281/zenodo.13754300
+
+The datasets themselves are not redistributed here; the notebook downloads
+them from these sources.

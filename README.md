@@ -116,5 +116,7 @@ for feedback throughout.
 
 ## License
 
-The code and the stored results are released under the MIT License; see
-`LICENSE`.
+The code and the stored predictions are released under the MIT License; see
+`LICENSE`. The observed values stored alongside the predictions in
+`artifacts.zip` are excerpts of the source datasets and remain under those
+datasets' licenses; see `NOTICE`.
