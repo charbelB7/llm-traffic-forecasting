@@ -1,5 +1,7 @@
 # Trained Baselines, Zero-Shot Foundation Models, and Self-Refined LLMs for Communication Traffic Forecasting
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25304942.svg)](https://doi.org/10.5281/zenodo.25304942)
+
 This repository is the experimental record for the paper of the same title. It
 contains one notebook that loads three public telecom datasets, runs seven
 forecasters under a shared protocol, and regenerates every table and figure in
@@ -101,8 +103,11 @@ their original sources, and each remains under its own license.
 
 ## Citation
 
-If you use this code or the stored results, please cite the paper. Citation
-metadata is in `CITATION.cff`.
+If you use this code or the stored results, please cite the paper. The
+archived release is at <https://doi.org/10.5281/zenodo.25304942>; that DOI
+always resolves to the latest version, and version 1.0 specifically is
+<https://doi.org/10.5281/zenodo.25304943>. Citation metadata is in
+`CITATION.cff`.
 
 ## Acknowledgments
 
