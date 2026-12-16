@@ -1,0 +1,9 @@
+# Full regeneration (RUN_MODE = "full"), in addition to requirements.txt.
+# TensorFlow restricts the usable Python versions (3.13 or earlier at the time of writing).
+-r requirements.txt
+tensorflow
+torch
+transformers
+accelerate
+einops
+chronos-forecasting

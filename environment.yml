@@ -1,0 +1,10 @@
+# Conda environment for cached replay. For full regeneration, also run:
+#   pip install -r requirements-full.txt
+name: llm-traffic-forecasting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - -r requirements.txt

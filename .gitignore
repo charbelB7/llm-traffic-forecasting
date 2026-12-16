@@ -1,0 +1,14 @@
+# Downloaded datasets and extracted artifacts
+data/
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

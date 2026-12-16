@@ -1,0 +1,12 @@
+# Cached replay: rebuilds every table and figure from artifacts.zip.
+jupyter
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+statsmodels
+xgboost
+rarfile
+requests
+openai
